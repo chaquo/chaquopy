@@ -5,8 +5,8 @@ Version summary
           <../../documentation/>`_ for instructions.
 
 +-------------------+-------------------+-------------------+-------------------+
-|Chaquopy version   |Python versions    |Supported Android  |Minimum Android API|
-|                   |                   |Gradle plugin      |level              |
+|Chaquopy version   |Supported          |Supported Android  |Minimum Android API|
+|                   |Python versions    |Gradle plugin      |level              |
 |                   |                   |versions           |                   |
 +===================+===================+===================+===================+
 |17.2               |                   |7.3 - 9.5          |                   |
@@ -49,5 +49,5 @@ Version summary
 +-------------------+                   +-------------------+                   +
 |3.0 - 3.3          |                   |2.3 - 3.1          |                   |
 +-------------------+                   +-------------------+                   +
-|1.1 - 2.1          |2.7 / 3.6          |2.2 - 3.0          |15                 |
+|1.1 - 2.1          |2.7, 3.6           |2.2 - 3.0          |15                 |
 +-------------------+-------------------+-------------------+-------------------+
