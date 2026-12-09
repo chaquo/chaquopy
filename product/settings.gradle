@@ -6,7 +6,9 @@ pluginManagement {
     }
 }
 dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    // With Gradle 7.0, this setting prevents Android Studio syncing the project
+    // (https://github.com/gradle/gradle/issues/15732).
+    // repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         google()
         maven { url = uri("https://maven-central.storage-download.googleapis.com/maven2") }
