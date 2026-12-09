@@ -1,9 +1,9 @@
 pluginManagement {
     repositories {
+        maven { url = uri("""{{ chaquopyRepository }}""") }
         google()
         maven { url = uri("https://maven-central.storage-download.googleapis.com/maven2") }
         gradlePluginPortal()
-        maven { url = uri("""{{ chaquopyRepository }}""") }
     }}
 
 dependencyResolutionManagement {
