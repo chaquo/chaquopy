@@ -19,11 +19,11 @@ public class Common {
     static {
         // Version, build number
         PYTHON_VERSIONS.put("3.10.22", "0");
-        PYTHON_VERSIONS.put("3.11.17", "0");
-        PYTHON_VERSIONS.put("3.12.15", "0");
-        PYTHON_VERSIONS.put("3.13.16", "0");
-        PYTHON_VERSIONS.put("3.14.8", "0");
-        PYTHON_VERSIONS.put("3.15.0", "0");
+        PYTHON_VERSIONS.put("3.11.18", "0");
+        PYTHON_VERSIONS.put("3.12.16", "0");
+        PYTHON_VERSIONS.put("3.13.18", "0");
+        PYTHON_VERSIONS.put("3.14.11", "0");
+        PYTHON_VERSIONS.put("3.15.3", "0");
     }
 
     public static List<String> PYTHON_VERSIONS_SHORT = new ArrayList<>();
