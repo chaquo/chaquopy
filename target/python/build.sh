@@ -48,8 +48,8 @@ if [ $version_int -eq 312 ]; then
 fi
 
 # https://github.com/python/cpython/pull/158530
-# TODO: reduce to `-eq 313` once this is released in newer Python versions.
-if [ $version_int -ge 313 ]; then
+# has now been released in newer Python versions.
+if [ $version_int -eq 313 ]; then
     patches+=" mimalloc"
 fi
 
